@@ -1,0 +1,8 @@
+sheep-body.svg not fluffy enough
+sheep-head.svg too ugly, eyes grew on top of head, looks like a mouse from front, needs adjustment
+main.svg grass too sparse, needs to cover the ground
+Too neat, use python script to randomize positions, add transformations to grass to make less uniform. Four sheep legs are parallel without joints and identical. Split into four different shapes, each with one joint, modify
+sun.svg make sun bigger, looks very hot
+Make the sun happier instead, keep everything else unchanged
+Copy a few more sheep in the distance using transformations
+These sheep need to be placed on the ground following perspective (can use python to calculate coordinates and proportions)
