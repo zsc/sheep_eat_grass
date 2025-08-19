@@ -1,30 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg">
-    <!-- Sun rays -->
-    <g stroke="#ffd700" stroke-width="3" stroke-linecap="round">
-        <!-- Top ray -->
-        <line x1="50" y1="10" x2="50" y2="25"/>
-        <!-- Top-right ray -->
-        <line x1="75" y1="18" x2="65" y2="30"/>
-        <!-- Right ray -->
-        <line x1="90" y1="50" x2="75" y2="50"/>
-        <!-- Bottom-right ray -->
-        <line x1="75" y1="82" x2="65" y2="70"/>
-        <!-- Bottom ray -->
-        <line x1="50" y1="90" x2="50" y2="75"/>
-        <!-- Bottom-left ray -->
-        <line x1="25" y1="82" x2="35" y2="70"/>
-        <!-- Left ray -->
-        <line x1="10" y1="50" x2="25" y2="50"/>
-        <!-- Top-left ray -->
-        <line x1="25" y1="18" x2="35" y2="30"/>
+<svg width="150" height="150" xmlns="http://www.w3.org/2000/svg">
+    <!-- Gradient for hot sun -->
+    <defs>
+        <radialGradient id="sunGradient">
+            <stop offset="0%" style="stop-color:#fff700;stop-opacity:1" />
+            <stop offset="50%" style="stop-color:#ffdb00;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#ff8c00;stop-opacity:1" />
+        </radialGradient>
+    </defs>
+    
+    <!-- Long intense sun rays -->
+    <g stroke="#ff8c00" stroke-width="4" stroke-linecap="round" opacity="0.8">
+        <!-- Primary rays - longer and thicker -->
+        <line x1="75" y1="5" x2="75" y2="35"/>
+        <line x1="115" y1="20" x2="100" y2="40"/>
+        <line x1="145" y1="75" x2="115" y2="75"/>
+        <line x1="115" y1="130" x2="100" y2="110"/>
+        <line x1="75" y1="145" x2="75" y2="115"/>
+        <line x1="35" y1="130" x2="50" y2="110"/>
+        <line x1="5" y1="75" x2="35" y2="75"/>
+        <line x1="35" y1="20" x2="50" y2="40"/>
     </g>
     
-    <!-- Sun circle -->
-    <circle cx="50" cy="50" r="20" fill="#ffd700"/>
+    <!-- Secondary rays - medium length -->
+    <g stroke="#ffa500" stroke-width="3" stroke-linecap="round" opacity="0.7">
+        <line x1="105" y1="12" x2="95" y2="30"/>
+        <line x1="138" y1="45" x2="120" y2="55"/>
+        <line x1="138" y1="105" x2="120" y2="95"/>
+        <line x1="105" y1="138" x2="95" y2="120"/>
+        <line x1="45" y1="138" x2="55" y2="120"/>
+        <line x1="12" y1="105" x2="30" y2="95"/>
+        <line x1="12" y1="45" x2="30" y2="55"/>
+        <line x1="45" y1="12" x2="55" y2="30"/>
+    </g>
     
-    <!-- Happy face on sun -->
-    <circle cx="42" cy="45" r="3" fill="#333"/>
-    <circle cx="58" cy="45" r="3" fill="#333"/>
-    <path d="M 40 55 Q 50 60 60 55" stroke="#333" stroke-width="2" fill="none"/>
+    <!-- Wavy heat rays -->
+    <g stroke="#ffb347" stroke-width="2" fill="none" opacity="0.5">
+        <path d="M 60 10 Q 65 15 60 20"/>
+        <path d="M 90 10 Q 85 15 90 20"/>
+        <path d="M 130 60 Q 135 65 130 70"/>
+        <path d="M 130 80 Q 135 85 130 90"/>
+        <path d="M 90 130 Q 85 135 90 140"/>
+        <path d="M 60 130 Q 65 135 60 140"/>
+        <path d="M 20 90 Q 15 85 20 80"/>
+        <path d="M 20 70 Q 15 65 20 60"/>
+    </g>
+    
+    <!-- Large hot sun circle with gradient -->
+    <circle cx="75" cy="75" r="35" fill="url(#sunGradient)"/>
+    
+    <!-- Inner glow -->
+    <circle cx="75" cy="75" r="30" fill="#fff700" opacity="0.6"/>
+    
+    <!-- Happy sun face -->
+    <circle cx="62" cy="70" r="4" fill="#333"/>
+    <circle cx="88" cy="70" r="4" fill="#333"/>
+    <circle cx="63" cy="69" r="2" fill="white"/>
+    <circle cx="89" cy="69" r="2" fill="white"/>
+    
+    <!-- Big happy smile -->
+    <path d="M 60 82 Q 75 92 90 82" stroke="#333" stroke-width="3" fill="none"/>
+    
+    <!-- Rosy cheeks -->
+    <ellipse cx="50" cy="78" rx="8" ry="5" fill="#ff6b6b" opacity="0.3"/>
+    <ellipse cx="100" cy="78" rx="8" ry="5" fill="#ff6b6b" opacity="0.3"/>
 </svg>

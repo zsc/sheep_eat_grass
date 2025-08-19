@@ -6,19 +6,282 @@
     <!-- Ground -->
     <rect y="400" width="800" height="200" fill="#7CFC00"/>
     
-    <!-- Import sun -->
-    <image x="650" y="50" width="100" height="100" xlink:href="components/sun.svg"/>
+    <!-- Import sun (larger and hotter) -->
+    <image x="600" y="30" width="150" height="150" xlink:href="components/sun.svg"/>
     
     <!-- Import clouds -->
     <image x="100" y="80" width="120" height="60" xlink:href="components/cloud1.svg"/>
     <image x="400" y="50" width="150" height="70" xlink:href="components/cloud2.svg"/>
     
-    <!-- Import grass patches -->
-    <image x="50" y="420" width="100" height="80" xlink:href="components/grass.svg"/>
-    <image x="200" y="430" width="100" height="80" xlink:href="components/grass.svg"/>
-    <image x="500" y="425" width="100" height="80" xlink:href="components/grass.svg"/>
-    <image x="650" y="435" width="100" height="80" xlink:href="components/grass.svg"/>
+    <!-- Randomly generated grass patches -->
+    <image x="745" y="427" width="87" height="70" xlink:href="components/grass.svg" transform="rotate(6.6 788.5 462.0) skewX(-3.8)"/>
+    <image x="551" y="463" width="91" height="73" xlink:href="components/grass.svg" transform="rotate(-9.6 596.5 499.5) skewX(0.2)"/>
+    <image x="739" y="480" width="106" height="85" xlink:href="components/grass.svg" transform="rotate(2.8 792.0 522.5) skewX(-2.0)"/>
+    <image x="384" y="548" width="81" height="65" xlink:href="components/grass.svg" transform="rotate(-14.9 424.5 580.5) skewX(3.9)"/>
+    <image x="393" y="438" width="95" height="76" xlink:href="components/grass.svg" transform="rotate(-12.3 440.5 476.0) skewX(3.5)"/>
+    <image x="608" y="433" width="110" height="88" xlink:href="components/grass.svg" transform="rotate(-8.1 663.0 477.0) skewX(-0.6)"/>
+    <image x="619" y="448" width="87" height="70" xlink:href="components/grass.svg" transform="rotate(7.8 662.5 483.0) skewX(2.4)"/>
+    <image x="702" y="450" width="112" height="89" xlink:href="components/grass.svg" transform="rotate(-8.5 758.0 494.5) skewX(-0.4)"/>
+    <image x="586" y="530" width="87" height="69" xlink:href="components/grass.svg" transform="rotate(-3.7 629.5 564.5) skewX(0.1)"/>
+    <image x="73" y="495" width="94" height="75" xlink:href="components/grass.svg" transform="rotate(-1.7 120.0 532.5) skewX(-4.4)"/>
+    <image x="515" y="467" width="86" height="68" xlink:href="components/grass.svg" transform="rotate(-12.0 558.0 501.0) skewX(3.8)"/>
+    <image x="647" y="452" width="99" height="79" xlink:href="components/grass.svg" transform="rotate(1.1 696.5 491.5) skewX(1.1)"/>
+    <image x="-38" y="473" width="84" height="67" xlink:href="components/grass.svg" transform="rotate(-7.2 4.0 506.5) skewX(-1.5)"/>
+    <image x="-10" y="441" width="115" height="92" xlink:href="components/grass.svg" transform="rotate(9.3 47.5 487.0) skewX(-4.1)"/>
+    <image x="650" y="419" width="96" height="76" xlink:href="components/grass.svg" transform="rotate(10.6 698.0 457.0) skewX(-4.6)"/>
+    <image x="265" y="444" width="89" height="71" xlink:href="components/grass.svg" transform="rotate(-8.1 309.5 479.5) skewX(-3.5)"/>
+    <image x="628" y="483" width="111" height="89" xlink:href="components/grass.svg" transform="rotate(4.7 683.5 527.5) skewX(4.7)"/>
+    <image x="220" y="513" width="104" height="83" xlink:href="components/grass.svg" transform="rotate(-1.5 272.0 554.5) skewX(1.9)"/>
+    <image x="613" y="458" width="80" height="64" xlink:href="components/grass.svg" transform="rotate(12.9 653.0 490.0) skewX(0.3)"/>
+    <image x="655" y="539" width="90" height="72" xlink:href="components/grass.svg" transform="rotate(7.6 700.0 575.0) skewX(-5.0)"/>
+    <image x="474" y="550" width="85" height="68" xlink:href="components/grass.svg" transform="rotate(-13.7 516.5 584.0) skewX(0.1)"/>
+    <image x="748" y="441" width="85" height="68" xlink:href="components/grass.svg" transform="rotate(-10.7 790.5 475.0) skewX(-2.5)"/>
+    <image x="-34" y="511" width="82" height="66" xlink:href="components/grass.svg" transform="rotate(-9.5 7.0 544.0) skewX(3.8)"/>
+    <image x="2" y="444" width="112" height="89" xlink:href="components/grass.svg" transform="rotate(-13.3 58.0 488.5) skewX(-3.0)"/>
+    <image x="244" y="536" width="101" height="81" xlink:href="components/grass.svg" transform="rotate(-13.5 294.5 576.5) skewX(1.3)"/>
+    <image x="159" y="420" width="113" height="91" xlink:href="components/grass.svg" transform="rotate(6.9 215.5 465.5) skewX(-2.3)"/>
+    <image x="79" y="530" width="111" height="89" xlink:href="components/grass.svg" transform="rotate(-11.6 134.5 574.5) skewX(1.0)"/>
+    <image x="-12" y="537" width="107" height="86" xlink:href="components/grass.svg" transform="rotate(-0.6 41.5 580.0) skewX(5.0)"/>
+    <image x="6" y="479" width="110" height="88" xlink:href="components/grass.svg" transform="rotate(4.6 61.0 523.0) skewX(-4.5)"/>
+    <image x="336" y="426" width="96" height="77" xlink:href="components/grass.svg" transform="rotate(-12.3 384.0 464.5) skewX(3.0)"/>
+    <image x="324" y="481" width="83" height="66" xlink:href="components/grass.svg" transform="rotate(4.0 365.5 514.0) skewX(-2.9)"/>
+    <image x="630" y="468" width="87" height="69" xlink:href="components/grass.svg" transform="rotate(4.4 673.5 502.5) skewX(0.6)"/>
+    <image x="335" y="518" width="111" height="89" xlink:href="components/grass.svg" transform="rotate(8.1 390.5 562.5) skewX(2.0)"/>
+    <image x="-47" y="417" width="111" height="89" xlink:href="components/grass.svg" transform="rotate(0.6 8.5 461.5) skewX(0.9)"/>
+    <image x="174" y="484" width="98" height="79" xlink:href="components/grass.svg" transform="rotate(12.7 223.0 523.5) skewX(-0.9)"/>
+    <image x="373" y="541" width="107" height="85" xlink:href="components/grass.svg" transform="rotate(-4.1 426.5 583.5) skewX(-1.6)"/>
+    <image x="450" y="436" width="108" height="87" xlink:href="components/grass.svg" transform="rotate(-6.6 504.0 479.5) skewX(-3.7)"/>
+    <image x="488" y="542" width="95" height="76" xlink:href="components/grass.svg" transform="rotate(8.0 535.5 580.0) skewX(-3.1)"/>
+    <image x="347" y="546" width="109" height="87" xlink:href="components/grass.svg" transform="rotate(6.5 401.5 589.5) skewX(-2.4)"/>
+    <image x="186" y="467" width="92" height="73" xlink:href="components/grass.svg" transform="rotate(-12.0 232.0 503.5) skewX(-4.6)"/>
+    <image x="-16" y="430" width="113" height="90" xlink:href="components/grass.svg" transform="rotate(-8.3 40.5 475.0) skewX(0.7)"/>
+    <image x="246" y="515" width="85" height="68" xlink:href="components/grass.svg" transform="rotate(2.5 288.5 549.0) skewX(-1.2)"/>
+    <image x="410" y="423" width="82" height="66" xlink:href="components/grass.svg" transform="rotate(4.1 451.0 456.0) skewX(2.0)"/>
+    <image x="391" y="466" width="84" height="67" xlink:href="components/grass.svg" transform="rotate(-6.7 433.0 499.5) skewX(2.2)"/>
+    <image x="434" y="414" width="113" height="90" xlink:href="components/grass.svg" transform="rotate(4.3 490.5 459.0) skewX(-4.0)"/>
+    <image x="437" y="485" width="100" height="80" xlink:href="components/grass.svg" transform="rotate(8.8 487.0 525.0) skewX(-2.6)"/>
+    <image x="254" y="517" width="101" height="81" xlink:href="components/grass.svg" transform="rotate(11.5 304.5 557.5) skewX(2.1)"/>
+    <image x="691" y="510" width="86" height="69" xlink:href="components/grass.svg" transform="rotate(3.6 734.0 544.5) skewX(3.2)"/>
+    <image x="344" y="421" width="93" height="75" xlink:href="components/grass.svg" transform="rotate(-10.5 390.5 458.5) skewX(-3.4)"/>
+    <image x="169" y="447" width="111" height="89" xlink:href="components/grass.svg" transform="rotate(-11.7 224.5 491.5) skewX(-0.8)"/>
+    <image x="639" y="484" width="100" height="80" xlink:href="components/grass.svg" transform="rotate(1.7 689.0 524.0) skewX(0.5)"/>
+    <image x="-50" y="431" width="97" height="78" xlink:href="components/grass.svg" transform="rotate(-6.2 -1.5 470.0) skewX(-1.2)"/>
+    <image x="290" y="460" width="93" height="74" xlink:href="components/grass.svg" transform="rotate(-0.5 336.5 497.0) skewX(-0.5)"/>
+    <image x="677" y="443" width="103" height="82" xlink:href="components/grass.svg" transform="rotate(-6.9 728.5 484.0) skewX(0.1)"/>
+    <image x="595" y="546" width="111" height="89" xlink:href="components/grass.svg" transform="rotate(13.8 650.5 590.5) skewX(0.0)"/>
+    <image x="169" y="454" width="99" height="79" xlink:href="components/grass.svg" transform="rotate(10.3 218.5 493.5) skewX(1.1)"/>
+    <image x="14" y="476" width="119" height="95" xlink:href="components/grass.svg" transform="rotate(2.7 73.5 523.5) skewX(3.4)"/>
+    <image x="-30" y="549" width="107" height="86" xlink:href="components/grass.svg" transform="rotate(-3.5 23.5 592.0) skewX(3.9)"/>
+    <image x="355" y="482" width="116" height="93" xlink:href="components/grass.svg" transform="rotate(-11.1 413.0 528.5) skewX(3.0)"/>
+    <image x="445" y="461" width="89" height="71" xlink:href="components/grass.svg" transform="rotate(-5.4 489.5 496.5) skewX(0.0)"/>
     
+    <!-- Randomly generated grass patches -->
+    <image x="563" y="528" width="102" height="92" xlink:href="components/grass.svg" transform="rotate(11.1 614.0 574.0) skewX(1.7)"/>
+    <image x="342" y="502" width="103" height="92" xlink:href="components/grass.svg" transform="rotate(-10.7 393.5 548.0) skewX(4.5)"/>
+    <image x="-29" y="494" width="123" height="111" xlink:href="components/grass.svg" transform="rotate(6.6 32.5 549.5) skewX(-2.9)"/>
+    <image x="235" y="443" width="113" height="101" xlink:href="components/grass.svg" transform="rotate(-7.5 291.5 493.5) skewX(-0.1)"/>
+    <image x="242" y="522" width="97" height="87" xlink:href="components/grass.svg" transform="rotate(12.8 290.5 565.5) skewX(3.3)"/>
+    <image x="356" y="496" width="94" height="84" xlink:href="components/grass.svg" transform="rotate(-1.3 403.0 538.0) skewX(-4.1)"/>
+    <image x="552" y="519" width="132" height="119" xlink:href="components/grass.svg" transform="rotate(-5.4 618.0 578.5) skewX(2.1)"/>
+    <image x="701" y="528" width="94" height="84" xlink:href="components/grass.svg" transform="rotate(-10.5 748.0 570.0) skewX(-2.9)"/>
+    <image x="543" y="462" width="138" height="124" xlink:href="components/grass.svg" transform="rotate(6.7 612.0 524.0) skewX(3.6)"/>
+    <image x="742" y="498" width="135" height="121" xlink:href="components/grass.svg" transform="rotate(4.5 809.5 558.5) skewX(-1.5)"/>
+    <image x="132" y="469" width="120" height="108" xlink:href="components/grass.svg" transform="rotate(7.7 192.0 523.0) skewX(3.4)"/>
+    <image x="58" y="434" width="119" height="107" xlink:href="components/grass.svg" transform="rotate(1.4 117.5 487.5) skewX(-4.2)"/>
+    <image x="662" y="447" width="95" height="85" xlink:href="components/grass.svg" transform="rotate(7.4 709.5 489.5) skewX(3.5)"/>
+    <image x="0" y="418" width="132" height="119" xlink:href="components/grass.svg" transform="rotate(-8.0 66.0 477.5) skewX(-0.5)"/>
+    <image x="-18" y="485" width="91" height="82" xlink:href="components/grass.svg" transform="rotate(-2.7 27.5 526.0) skewX(4.2)"/>
+    <image x="716" y="440" width="117" height="106" xlink:href="components/grass.svg" transform="rotate(8.7 774.5 493.0) skewX(-1.6)"/>
+    <image x="435" y="531" width="143" height="129" xlink:href="components/grass.svg" transform="rotate(-1.8 506.5 595.5) skewX(4.8)"/>
+    <image x="657" y="438" width="126" height="114" xlink:href="components/grass.svg" transform="rotate(-5.8 720.0 495.0) skewX(-4.5)"/>
+    <image x="249" y="412" width="115" height="103" xlink:href="components/grass.svg" transform="rotate(10.2 306.5 463.5) skewX(1.4)"/>
+    <image x="314" y="544" width="144" height="129" xlink:href="components/grass.svg" transform="rotate(0.1 386.0 608.5) skewX(1.3)"/>
+    <image x="742" y="464" width="104" height="93" xlink:href="components/grass.svg" transform="rotate(8.8 794.0 510.5) skewX(0.6)"/>
+    <image x="-33" y="414" width="95" height="85" xlink:href="components/grass.svg" transform="rotate(6.3 14.5 456.5) skewX(-0.5)"/>
+    <image x="551" y="448" width="146" height="131" xlink:href="components/grass.svg" transform="rotate(-2.1 624.0 513.5) skewX(-3.0)"/>
+    <image x="738" y="487" width="132" height="119" xlink:href="components/grass.svg" transform="rotate(-7.0 804.0 546.5) skewX(2.3)"/>
+    <image x="307" y="485" width="145" height="131" xlink:href="components/grass.svg" transform="rotate(-7.2 379.5 550.5) skewX(4.8)"/>
+    <image x="344" y="504" width="131" height="118" xlink:href="components/grass.svg" transform="rotate(7.5 409.5 563.0) skewX(-4.9)"/>
+    <image x="122" y="433" width="105" height="94" xlink:href="components/grass.svg" transform="rotate(-8.6 174.5 480.0) skewX(-1.7)"/>
+    <image x="697" y="524" width="113" height="102" xlink:href="components/grass.svg" transform="rotate(3.5 753.5 575.0) skewX(4.1)"/>
+    <image x="12" y="497" width="133" height="120" xlink:href="components/grass.svg" transform="rotate(-10.9 78.5 557.0) skewX(0.8)"/>
+    <image x="470" y="526" width="95" height="85" xlink:href="components/grass.svg" transform="rotate(-10.9 517.5 568.5) skewX(3.2)"/>
+    <image x="89" y="434" width="146" height="131" xlink:href="components/grass.svg" transform="rotate(-9.4 162.0 499.5) skewX(2.6)"/>
+    <image x="334" y="545" width="134" height="121" xlink:href="components/grass.svg" transform="rotate(6.6 401.0 605.5) skewX(-1.5)"/>
+    <image x="521" y="461" width="132" height="118" xlink:href="components/grass.svg" transform="rotate(-3.5 587.0 520.0) skewX(-2.3)"/>
+    <image x="262" y="457" width="110" height="99" xlink:href="components/grass.svg" transform="rotate(-12.6 317.0 506.5) skewX(-0.9)"/>
+    <image x="364" y="546" width="112" height="101" xlink:href="components/grass.svg" transform="rotate(10.8 420.0 596.5) skewX(1.9)"/>
+    <image x="58" y="435" width="137" height="123" xlink:href="components/grass.svg" transform="rotate(0.8 126.5 496.5) skewX(2.8)"/>
+    <image x="187" y="445" width="118" height="106" xlink:href="components/grass.svg" transform="rotate(3.3 246.0 498.0) skewX(-3.7)"/>
+    <image x="322" y="464" width="97" height="87" xlink:href="components/grass.svg" transform="rotate(-12.1 370.5 507.5) skewX(-0.3)"/>
+    <image x="96" y="550" width="100" height="90" xlink:href="components/grass.svg" transform="rotate(-12.2 146.0 595.0) skewX(-1.0)"/>
+    <image x="196" y="429" width="106" height="96" xlink:href="components/grass.svg" transform="rotate(1.7 249.0 477.0) skewX(-4.9)"/>
+    <image x="301" y="492" width="127" height="115" xlink:href="components/grass.svg" transform="rotate(1.6 364.5 549.5) skewX(0.5)"/>
+    <image x="707" y="474" width="97" height="88" xlink:href="components/grass.svg" transform="rotate(5.5 755.5 518.0) skewX(3.7)"/>
+    <image x="587" y="497" width="144" height="130" xlink:href="components/grass.svg" transform="rotate(-11.7 659.0 562.0) skewX(-3.4)"/>
+    <image x="182" y="440" width="94" height="85" xlink:href="components/grass.svg" transform="rotate(-6.7 229.0 482.5) skewX(0.9)"/>
+    <image x="280" y="500" width="121" height="109" xlink:href="components/grass.svg" transform="rotate(-6.6 340.5 554.5) skewX(4.2)"/>
+    <image x="26" y="523" width="97" height="87" xlink:href="components/grass.svg" transform="rotate(9.4 74.5 566.5) skewX(0.7)"/>
+    <image x="58" y="540" width="145" height="130" xlink:href="components/grass.svg" transform="rotate(-2.5 130.5 605.0) skewX(-0.5)"/>
+    <image x="735" y="448" width="94" height="84" xlink:href="components/grass.svg" transform="rotate(-2.8 782.0 490.0) skewX(-1.0)"/>
+    <image x="12" y="545" width="113" height="102" xlink:href="components/grass.svg" transform="rotate(-11.7 68.5 596.0) skewX(0.2)"/>
+    <image x="140" y="468" width="142" height="128" xlink:href="components/grass.svg" transform="rotate(13.1 211.0 532.0) skewX(-3.6)"/>
+    <image x="-30" y="507" width="119" height="107" xlink:href="components/grass.svg" transform="rotate(4.3 29.5 560.5) skewX(-1.6)"/>
+    <image x="206" y="487" width="92" height="82" xlink:href="components/grass.svg" transform="rotate(3.2 252.0 528.0) skewX(2.0)"/>
+    <image x="683" y="539" width="99" height="89" xlink:href="components/grass.svg" transform="rotate(-1.1 732.5 583.5) skewX(-0.7)"/>
+    <image x="54" y="548" width="91" height="82" xlink:href="components/grass.svg" transform="rotate(5.6 99.5 589.0) skewX(-3.6)"/>
+    <image x="436" y="543" width="90" height="81" xlink:href="components/grass.svg" transform="rotate(-12.7 481.0 583.5) skewX(0.8)"/>
+    <image x="264" y="470" width="131" height="118" xlink:href="components/grass.svg" transform="rotate(9.2 329.5 529.0) skewX(-0.5)"/>
+    <image x="689" y="472" width="143" height="129" xlink:href="components/grass.svg" transform="rotate(-3.9 760.5 536.5) skewX(-3.5)"/>
+    <image x="70" y="543" width="121" height="109" xlink:href="components/grass.svg" transform="rotate(9.6 130.5 597.5) skewX(0.5)"/>
+    <image x="235" y="426" width="146" height="132" xlink:href="components/grass.svg" transform="rotate(-7.4 308.0 492.0) skewX(-0.1)"/>
+    <image x="-12" y="490" width="101" height="91" xlink:href="components/grass.svg" transform="rotate(-1.4 38.5 535.5) skewX(-4.2)"/>
+    <image x="322" y="532" width="101" height="91" xlink:href="components/grass.svg" transform="rotate(3.1 372.5 577.5) skewX(2.1)"/>
+    <image x="722" y="534" width="109" height="98" xlink:href="components/grass.svg" transform="rotate(-3.1 776.5 583.0) skewX(-2.2)"/>
+    <image x="425" y="424" width="113" height="101" xlink:href="components/grass.svg" transform="rotate(-2.2 481.5 474.5) skewX(-4.7)"/>
+    <image x="703" y="496" width="116" height="104" xlink:href="components/grass.svg" transform="rotate(-8.0 761.0 548.0) skewX(-3.4)"/>
+    <image x="587" y="432" width="124" height="112" xlink:href="components/grass.svg" transform="rotate(10.4 649.0 488.0) skewX(4.1)"/>
+    <image x="147" y="549" width="97" height="87" xlink:href="components/grass.svg" transform="rotate(-2.1 195.5 592.5) skewX(2.6)"/>
+    <image x="610" y="430" width="119" height="107" xlink:href="components/grass.svg" transform="rotate(-3.5 669.5 483.5) skewX(-3.2)"/>
+    <image x="579" y="457" width="127" height="114" xlink:href="components/grass.svg" transform="rotate(4.9 642.5 514.0) skewX(2.1)"/>
+    <image x="458" y="481" width="109" height="98" xlink:href="components/grass.svg" transform="rotate(-4.1 512.5 530.0) skewX(-3.6)"/>
+    <image x="52" y="536" width="136" height="122" xlink:href="components/grass.svg" transform="rotate(-14.4 120.0 597.0) skewX(5.0)"/>
+    <image x="375" y="495" width="130" height="117" xlink:href="components/grass.svg" transform="rotate(11.7 440.0 553.5) skewX(4.5)"/>
+    <image x="436" y="475" width="128" height="115" xlink:href="components/grass.svg" transform="rotate(9.1 500.0 532.5) skewX(4.6)"/>
+    <image x="178" y="419" width="149" height="134" xlink:href="components/grass.svg" transform="rotate(6.5 252.5 486.0) skewX(1.6)"/>
+    <image x="212" y="489" width="105" height="95" xlink:href="components/grass.svg" transform="rotate(-3.2 264.5 536.5) skewX(0.2)"/>
+    <image x="586" y="442" width="139" height="125" xlink:href="components/grass.svg" transform="rotate(-3.6 655.5 504.5) skewX(2.2)"/>
+    <image x="166" y="545" width="135" height="121" xlink:href="components/grass.svg" transform="rotate(-1.7 233.5 605.5) skewX(-0.9)"/>
+    <image x="364" y="487" width="112" height="101" xlink:href="components/grass.svg" transform="rotate(4.3 420.0 537.5) skewX(4.5)"/>
+    <image x="206" y="433" width="93" height="83" xlink:href="components/grass.svg" transform="rotate(8.4 252.5 474.5) skewX(1.7)"/>
+    <image x="338" y="519" width="120" height="108" xlink:href="components/grass.svg" transform="rotate(2.5 398.0 573.0) skewX(0.1)"/>
+    <image x="709" y="413" width="106" height="96" xlink:href="components/grass.svg" transform="rotate(-11.4 762.0 461.0) skewX(0.7)"/>
+    <image x="664" y="540" width="102" height="91" xlink:href="components/grass.svg" transform="rotate(11.7 715.0 585.5) skewX(-3.6)"/>
+    <image x="731" y="469" width="135" height="121" xlink:href="components/grass.svg" transform="rotate(6.0 798.5 529.5) skewX(-0.3)"/>
+    <image x="605" y="454" width="144" height="129" xlink:href="components/grass.svg" transform="rotate(12.2 677.0 518.5) skewX(2.8)"/>
+    <image x="417" y="429" width="144" height="129" xlink:href="components/grass.svg" transform="rotate(9.1 489.0 493.5) skewX(-0.2)"/>
+    <image x="191" y="411" width="106" height="96" xlink:href="components/grass.svg" transform="rotate(-0.4 244.0 459.0) skewX(1.2)"/>
+    <image x="-25" y="471" width="132" height="119" xlink:href="components/grass.svg" transform="rotate(0.3 41.0 530.5) skewX(-2.8)"/>
+    <image x="307" y="471" width="116" height="104" xlink:href="components/grass.svg" transform="rotate(11.2 365.0 523.0) skewX(-1.1)"/>
+    <image x="409" y="423" width="112" height="100" xlink:href="components/grass.svg" transform="rotate(9.3 465.0 473.0) skewX(4.4)"/>
+    <image x="338" y="542" width="95" height="85" xlink:href="components/grass.svg" transform="rotate(9.9 385.5 584.5) skewX(-1.5)"/>
+    <image x="393" y="502" width="123" height="111" xlink:href="components/grass.svg" transform="rotate(2.5 454.5 557.5) skewX(-1.4)"/>
+    <image x="595" y="436" width="147" height="132" xlink:href="components/grass.svg" transform="rotate(-4.9 668.5 502.0) skewX(-0.2)"/>
+    <image x="68" y="496" width="110" height="99" xlink:href="components/grass.svg" transform="rotate(9.7 123.0 545.5) skewX(0.4)"/>
+    <image x="502" y="516" width="145" height="130" xlink:href="components/grass.svg" transform="rotate(-7.1 574.5 581.0) skewX(-5.0)"/>
+    <image x="688" y="516" width="95" height="85" xlink:href="components/grass.svg" transform="rotate(-12.0 735.5 558.5) skewX(-2.6)"/>
+    <image x="174" y="525" width="122" height="110" xlink:href="components/grass.svg" transform="rotate(5.7 235.0 580.0) skewX(-4.6)"/>
+    <image x="-12" y="476" width="125" height="113" xlink:href="components/grass.svg" transform="rotate(4.5 50.5 532.5) skewX(3.3)"/>
+    <image x="81" y="437" width="146" height="131" xlink:href="components/grass.svg" transform="rotate(-14.0 154.0 502.5) skewX(-4.2)"/>
+    <image x="556" y="428" width="121" height="109" xlink:href="components/grass.svg" transform="rotate(-12.9 616.5 482.5) skewX(-4.8)"/>
+    <image x="322" y="428" width="113" height="102" xlink:href="components/grass.svg" transform="rotate(-13.6 378.5 479.0) skewX(-2.8)"/>
+    <image x="346" y="449" width="146" height="131" xlink:href="components/grass.svg" transform="rotate(11.5 419.0 514.5) skewX(-4.8)"/>
+    <image x="713" y="427" width="148" height="133" xlink:href="components/grass.svg" transform="rotate(9.0 787.0 493.5) skewX(-1.9)"/>
+    <image x="441" y="531" width="140" height="126" xlink:href="components/grass.svg" transform="rotate(3.4 511.0 594.0) skewX(-3.6)"/>
+    <image x="201" y="484" width="143" height="129" xlink:href="components/grass.svg" transform="rotate(3.3 272.5 548.5) skewX(-4.5)"/>
+    <image x="697" y="519" width="127" height="115" xlink:href="components/grass.svg" transform="rotate(-5.9 760.5 576.5) skewX(0.8)"/>
+    <image x="715" y="498" width="125" height="113" xlink:href="components/grass.svg" transform="rotate(3.4 777.5 554.5) skewX(2.0)"/>
+    <image x="571" y="527" width="115" height="104" xlink:href="components/grass.svg" transform="rotate(-12.4 628.5 579.0) skewX(3.2)"/>
+    <image x="499" y="496" width="101" height="90" xlink:href="components/grass.svg" transform="rotate(-5.1 549.5 541.0) skewX(4.6)"/>
+    <image x="54" y="525" width="137" height="124" xlink:href="components/grass.svg" transform="rotate(-13.7 122.5 587.0) skewX(-0.1)"/>
+    <image x="-1" y="500" width="103" height="93" xlink:href="components/grass.svg" transform="rotate(-5.1 50.5 546.5) skewX(2.6)"/>
+    <image x="254" y="488" width="100" height="90" xlink:href="components/grass.svg" transform="rotate(12.8 304.0 533.0) skewX(-5.0)"/>
+    <image x="481" y="516" width="131" height="118" xlink:href="components/grass.svg" transform="rotate(-4.4 546.5 575.0) skewX(2.1)"/>
+    <image x="447" y="457" width="138" height="124" xlink:href="components/grass.svg" transform="rotate(-2.8 516.0 519.0) skewX(-0.7)"/>
+    <image x="91" y="514" width="109" height="98" xlink:href="components/grass.svg" transform="rotate(4.3 145.5 563.0) skewX(-3.9)"/>
+    <image x="266" y="483" width="119" height="107" xlink:href="components/grass.svg" transform="rotate(6.4 325.5 536.5) skewX(2.0)"/>
+    <image x="498" y="430" width="100" height="90" xlink:href="components/grass.svg" transform="rotate(-5.3 548.0 475.0) skewX(2.3)"/>
+    <image x="677" y="444" width="139" height="125" xlink:href="components/grass.svg" transform="rotate(11.4 746.5 506.5) skewX(2.6)"/>
+    <image x="483" y="485" width="138" height="124" xlink:href="components/grass.svg" transform="rotate(5.8 552.0 547.0) skewX(-0.4)"/>
+    <image x="382" y="411" width="147" height="133" xlink:href="components/grass.svg" transform="rotate(2.9 455.5 477.5) skewX(0.7)"/>
+    <image x="355" y="479" width="109" height="98" xlink:href="components/grass.svg" transform="rotate(-3.0 409.5 528.0) skewX(2.5)"/>
+    <image x="445" y="498" width="135" height="122" xlink:href="components/grass.svg" transform="rotate(2.4 512.5 559.0) skewX(-2.0)"/>
+    
+    <!-- Distant sheep 1 - perspective positioned -->
+    <g transform="translate(58, 337) scale(0.368) rotate(10.4 100 75)">
+        <g transform="scale(-1, 1) translate(-200, 0)">
+            <!-- Import sheep body -->
+            <image x="0" y="0" width="200" height="150" xlink:href="components/sheep-body.svg"/>
+            
+            <!-- Import sheep head (various positions) -->
+            <image x="-30" y="40" width="80" height="80" xlink:href="components/sheep-head.svg"/>
+            
+            <!-- Import sheep legs -->
+            <image x="20" y="95" width="25" height="45" xlink:href="components/sheep-leg-front-left.svg"/>
+            <image x="50" y="97" width="25" height="45" xlink:href="components/sheep-leg-front-right.svg"/>
+            <image x="125" y="95" width="25" height="45" xlink:href="components/sheep-leg-back-left.svg"/>
+            <image x="155" y="96" width="25" height="45" xlink:href="components/sheep-leg-back-right.svg"/>
+        </g>
+    </g>
+
+    <!-- Distant sheep 2 - perspective positioned -->
+    <g transform="translate(92, 337) scale(0.368) rotate(5.6 100 75)">
+        <g transform="scale(-1, 1) translate(-200, 0)">
+            <!-- Import sheep body -->
+            <image x="0" y="0" width="200" height="150" xlink:href="components/sheep-body.svg"/>
+            
+            <!-- Import sheep head (various positions) -->
+            <image x="-20" y="30" width="80" height="80" xlink:href="components/sheep-head.svg"/>
+            
+            <!-- Import sheep legs -->
+            <image x="20" y="95" width="25" height="45" xlink:href="components/sheep-leg-front-left.svg"/>
+            <image x="50" y="97" width="25" height="45" xlink:href="components/sheep-leg-front-right.svg"/>
+            <image x="125" y="95" width="25" height="45" xlink:href="components/sheep-leg-back-left.svg"/>
+            <image x="155" y="96" width="25" height="45" xlink:href="components/sheep-leg-back-right.svg"/>
+        </g>
+    </g>
+
+    <!-- Distant sheep 3 - perspective positioned -->
+    <g transform="translate(675, 306) scale(0.608) rotate(18.7 100 75)">
+        <g transform="">
+            <!-- Import sheep body -->
+            <image x="0" y="0" width="200" height="150" xlink:href="components/sheep-body.svg"/>
+            
+            <!-- Import sheep head (various positions) -->
+            <image x="-20" y="40" width="80" height="80" xlink:href="components/sheep-head.svg"/>
+            
+            <!-- Import sheep legs -->
+            <image x="20" y="95" width="25" height="45" xlink:href="components/sheep-leg-front-left.svg"/>
+            <image x="50" y="97" width="25" height="45" xlink:href="components/sheep-leg-front-right.svg"/>
+            <image x="125" y="95" width="25" height="45" xlink:href="components/sheep-leg-back-left.svg"/>
+            <image x="155" y="96" width="25" height="45" xlink:href="components/sheep-leg-back-right.svg"/>
+        </g>
+    </g>
+
+    <!-- Distant sheep 4 - perspective positioned -->
+    <g transform="translate(104, 275) scale(0.848) rotate(3.3 100 75)">
+        <g transform="scale(-1, 1) translate(-200, 0)">
+            <!-- Import sheep body -->
+            <image x="0" y="0" width="200" height="150" xlink:href="components/sheep-body.svg"/>
+            
+            <!-- Import sheep head (various positions) -->
+            <image x="-30" y="30" width="80" height="80" xlink:href="components/sheep-head.svg"/>
+            
+            <!-- Import sheep legs -->
+            <image x="20" y="95" width="25" height="45" xlink:href="components/sheep-leg-front-left.svg"/>
+            <image x="50" y="97" width="25" height="45" xlink:href="components/sheep-leg-front-right.svg"/>
+            <image x="125" y="95" width="25" height="45" xlink:href="components/sheep-leg-back-left.svg"/>
+            <image x="155" y="96" width="25" height="45" xlink:href="components/sheep-leg-back-right.svg"/>
+        </g>
+    </g>
+
+    <!-- Distant sheep 5 - perspective positioned -->
+    <g transform="translate(429, 275) scale(0.900) rotate(0.0 100 75)">
+        <g transform="scale(-1, 1) translate(-200, 0)">
+            <!-- Import sheep body -->
+            <image x="0" y="0" width="200" height="150" xlink:href="components/sheep-body.svg"/>
+            
+            <!-- Import sheep head (various positions) -->
+            <image x="-20" y="40" width="80" height="80" xlink:href="components/sheep-head.svg"/>
+            
+            <!-- Import sheep legs -->
+            <image x="20" y="95" width="25" height="45" xlink:href="components/sheep-leg-front-left.svg"/>
+            <image x="50" y="97" width="25" height="45" xlink:href="components/sheep-leg-front-right.svg"/>
+            <image x="125" y="95" width="25" height="45" xlink:href="components/sheep-leg-back-left.svg"/>
+            <image x="155" y="96" width="25" height="45" xlink:href="components/sheep-leg-back-right.svg"/>
+        </g>
+    </g>
+
     <!-- Sheep eating grass position -->
     <g transform="translate(300, 350)">
         <!-- Import sheep body -->
@@ -27,13 +290,12 @@
         <!-- Import sheep head (lowered to eat grass) -->
         <image x="-30" y="40" width="80" height="80" xlink:href="components/sheep-head.svg"/>
         
-        <!-- Import sheep legs -->
-        <image x="20" y="100" width="20" height="40" xlink:href="components/sheep-leg.svg"/>
-        <image x="50" y="100" width="20" height="40" xlink:href="components/sheep-leg.svg"/>
-        <image x="130" y="100" width="20" height="40" xlink:href="components/sheep-leg.svg"/>
-        <image x="160" y="100" width="20" height="40" xlink:href="components/sheep-leg.svg"/>
+        <!-- Import sheep legs (different shapes with joints) -->
+        <image x="20" y="95" width="25" height="45" xlink:href="components/sheep-leg-front-left.svg"/>
+        <image x="50" y="97" width="25" height="45" xlink:href="components/sheep-leg-front-right.svg"/>
+        <image x="125" y="95" width="25" height="45" xlink:href="components/sheep-leg-back-left.svg"/>
+        <image x="155" y="96" width="25" height="45" xlink:href="components/sheep-leg-back-right.svg"/>
     </g>
     
-    <!-- Grass being eaten -->
-    <image x="270" y="430" width="100" height="80" xlink:href="components/grass.svg"/>
+    
 </svg>
