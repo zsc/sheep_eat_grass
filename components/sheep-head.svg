@@ -1,30 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="80" height="80" xmlns="http://www.w3.org/2000/svg">
-    <!-- Sheep head -->
-    <ellipse cx="40" cy="40" rx="35" ry="30" fill="#f5f5f5" stroke="#ddd" stroke-width="2"/>
+    <!-- Fluffy wool on top of head -->
+    <circle cx="30" cy="20" r="12" fill="white" opacity="0.9"/>
+    <circle cx="40" cy="18" r="13" fill="white" opacity="0.9"/>
+    <circle cx="50" cy="20" r="12" fill="white" opacity="0.9"/>
+    <circle cx="35" cy="25" r="11" fill="#f8f8f8" opacity="0.9"/>
+    <circle cx="45" cy="25" r="11" fill="#f8f8f8" opacity="0.9"/>
     
-    <!-- Ears -->
-    <ellipse cx="15" cy="35" rx="10" ry="18" fill="#333" transform="rotate(-30 15 35)"/>
-    <ellipse cx="65" cy="35" rx="10" ry="18" fill="#333" transform="rotate(30 65 35)"/>
+    <!-- Ears (positioned lower and more to the sides) -->
+    <ellipse cx="18" cy="40" rx="12" ry="20" fill="#ffd4d4" stroke="#ddd" stroke-width="1" transform="rotate(-25 18 40)"/>
+    <ellipse cx="62" cy="40" rx="12" ry="20" fill="#ffd4d4" stroke="#ddd" stroke-width="1" transform="rotate(25 62 40)"/>
     
-    <!-- Face (snout area) -->
-    <ellipse cx="40" cy="45" rx="20" ry="18" fill="#ffd4d4"/>
+    <!-- Inner ears -->
+    <ellipse cx="20" cy="40" rx="6" ry="12" fill="#ffb3b3" transform="rotate(-25 20 40)"/>
+    <ellipse cx="60" cy="40" rx="6" ry="12" fill="#ffb3b3" transform="rotate(25 60 40)"/>
     
-    <!-- Eyes -->
-    <circle cx="25" cy="35" r="5" fill="#333"/>
-    <circle cx="55" cy="35" r="5" fill="#333"/>
-    <circle cx="26" cy="34" r="2" fill="white"/>
-    <circle cx="56" cy="34" r="2" fill="white"/>
+    <!-- Main head shape (more sheep-like) -->
+    <ellipse cx="40" cy="42" rx="28" ry="32" fill="#f5f5f5"/>
     
-    <!-- Nose -->
-    <ellipse cx="40" cy="50" rx="8" ry="5" fill="#ff69b4"/>
+    <!-- Fluffy cheeks -->
+    <circle cx="20" cy="45" r="10" fill="white" opacity="0.7"/>
+    <circle cx="60" cy="45" r="10" fill="white" opacity="0.7"/>
     
-    <!-- Mouth (eating grass) -->
-    <path d="M 32 52 Q 40 58 48 52" stroke="#333" stroke-width="2" fill="none"/>
+    <!-- Face/snout area (narrower and more sheep-like) -->
+    <ellipse cx="40" cy="52" rx="16" ry="20" fill="#ffd4d4"/>
     
-    <!-- Some grass in mouth -->
-    <line x1="30" y1="55" x2="25" y2="60" stroke="#228b22" stroke-width="2"/>
-    <line x1="32" y1="55" x2="28" y2="61" stroke="#228b22" stroke-width="2"/>
-    <line x1="48" y1="55" x2="52" y2="60" stroke="#228b22" stroke-width="2"/>
-    <line x1="50" y1="55" x2="55" y2="61" stroke="#228b22" stroke-width="2"/>
+    <!-- Eyes (positioned correctly on the face, not too high) -->
+    <ellipse cx="28" cy="40" rx="4" ry="6" fill="#333"/>
+    <ellipse cx="52" cy="40" rx="4" ry="6" fill="#333"/>
+    <!-- Eye highlights -->
+    <circle cx="29" cy="39" r="2" fill="white"/>
+    <circle cx="53" cy="39" r="2" fill="white"/>
+    
+    <!-- Nose (sheep-style Y-shaped) -->
+    <path d="M 40 58 L 37 62 M 40 58 L 43 62" stroke="#333" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <circle cx="37" cy="62" r="2" fill="#333"/>
+    <circle cx="43" cy="62" r="2" fill="#333"/>
+    
+    <!-- Mouth (munching) -->
+    <path d="M 35 64 Q 40 66 45 64" stroke="#333" stroke-width="1.5" fill="none"/>
+    
+    <!-- Grass in mouth -->
+    <line x1="32" y1="65" x2="28" y2="70" stroke="#228b22" stroke-width="2"/>
+    <line x1="34" y1="65" x2="30" y2="71" stroke="#228b22" stroke-width="2"/>
+    <line x1="46" y1="65" x2="50" y2="70" stroke="#228b22" stroke-width="2"/>
+    <line x1="48" y1="65" x2="52" y2="71" stroke="#228b22" stroke-width="2"/>
+    <line x1="40" y1="66" x2="40" y2="72" stroke="#228b22" stroke-width="2"/>
 </svg>
