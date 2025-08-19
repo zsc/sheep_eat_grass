@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="100" height="80" xmlns="http://www.w3.org/2000/svg">
+    <!-- Grass blades -->
+    <g stroke-width="2" stroke-linecap="round">
+        <!-- Dark green grass -->
+        <line x1="10" y1="70" x2="8" y2="20" stroke="#228b22"/>
+        <line x1="15" y1="70" x2="13" y2="25" stroke="#2e7d32"/>
+        <line x1="20" y1="70" x2="18" y2="15" stroke="#228b22"/>
+        <line x1="25" y1="70" x2="23" y2="22" stroke="#2e7d32"/>
+        <line x1="30" y1="70" x2="28" y2="18" stroke="#228b22"/>
+        
+        <!-- Medium green grass -->
+        <line x1="35" y1="70" x2="33" y2="25" stroke="#32cd32"/>
+        <line x1="40" y1="70" x2="38" y2="20" stroke="#3cb371"/>
+        <line x1="45" y1="70" x2="43" y2="15" stroke="#32cd32"/>
+        <line x1="50" y1="70" x2="48" y2="23" stroke="#3cb371"/>
+        <line x1="55" y1="70" x2="53" y2="18" stroke="#32cd32"/>
+        
+        <!-- Light green grass -->
+        <line x1="60" y1="70" x2="58" y2="22" stroke="#90ee90"/>
+        <line x1="65" y1="70" x2="63" y2="25" stroke="#7cfc00"/>
+        <line x1="70" y1="70" x2="68" y2="20" stroke="#90ee90"/>
+        <line x1="75" y1="70" x2="73" y2="15" stroke="#7cfc00"/>
+        <line x1="80" y1="70" x2="78" y2="23" stroke="#90ee90"/>
+        <line x1="85" y1="70" x2="83" y2="18" stroke="#7cfc00"/>
+        <line x1="90" y1="70" x2="88" y2="25" stroke="#90ee90"/>
+        
+        <!-- Some curved grass for variety -->
+        <path d="M 12 70 Q 10 45 14 30" stroke="#228b22" fill="none"/>
+        <path d="M 42 70 Q 40 45 44 28" stroke="#3cb371" fill="none"/>
+        <path d="M 72 70 Q 70 45 74 32" stroke="#7cfc00" fill="none"/>
+    </g>
+</svg>

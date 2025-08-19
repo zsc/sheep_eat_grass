@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20" height="40" xmlns="http://www.w3.org/2000/svg">
+    <!-- Sheep leg -->
+    <rect x="5" y="0" width="10" height="30" fill="#333" rx="2"/>
+    <!-- Hoof -->
+    <ellipse cx="10" cy="32" rx="7" ry="5" fill="#222"/>
+</svg>
